@@ -131,5 +131,11 @@ export const additionalSkills = [
   '基本情報技術者（2025年取得）',
 ]
 
-export const projects = []
+export type Project = {
+  title: string
+  description: string
+  tags: string[]
+}
+
+export const projects: Project[] = []
 
