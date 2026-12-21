@@ -87,7 +87,6 @@ export default function App() {
               <h3>自己紹介</h3>
               <p>はじめまして。Daiga Nishizakiと申します。サーバーサイドエンジニア6年目で、Webサービスの開発・運用に携わっています。</p>
               <p>Python、Ruby on Rails、Go、React・TypeScript、AWSを使い、仕様検討・設計から実装、運用保守まで一貫して担当してきました。新規開発のチームリードや、AWSへの移行・運用改善も経験しています。</p>
-              <p>GitHubでは pd-1 として活動しています。個人開発で作ったものも、ここに少しずつまとめていきます。</p>
             </div>
           </div>
         </section>
