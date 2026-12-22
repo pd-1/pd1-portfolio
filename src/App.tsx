@@ -11,7 +11,7 @@ const navItems = [
 ]
 
 const scenes: { value: Theme; label: string }[] = [
-  { value: 'cosmic', label: '宇宙深海' },
+  { value: 'cosmic', label: '深淵' },
   { value: 'deep', label: '深海' },
   { value: 'shallow', label: '浅瀬' },
 ]
